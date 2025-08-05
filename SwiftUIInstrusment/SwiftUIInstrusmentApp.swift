@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct SwiftUIInstrusmentApp: App {
+    @State var viewModel = VehicleListViewModel()
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environment(viewModel)
         }
     }
 }
